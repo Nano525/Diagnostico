@@ -12,10 +12,11 @@ public class Main {
             System.out.println("Digite um numero: ");
             numero = sc.nextInt();
             if(numero!= 0){
-                System.out.println("Pusiste");
+                System.out.println("Pusiste este numero" + numero);
                 suma += numero;
             }
-        }while();
+        }while(numero != 0);
+        System.out.println("La suma total de los numeros es: " + suma);
 
 
     }
